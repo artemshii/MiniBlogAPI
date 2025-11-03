@@ -151,7 +151,7 @@ subscription {
 ```
 MiniBlogAPI/
 ├── ApplicationDbContext.cs         # EF Core DB context
-├── GraphQL/                        # GraphQL queries, mutations, and subscriptions
+├── Controllers/                    # GraphQL queries, mutations, and subscriptions
 ├── Models/                         # Entity models (User, Post, Like)
 ├── Migrations/                     # EF Core migrations
 ├── Program.cs                      # App entry point
