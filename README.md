@@ -29,7 +29,7 @@ cd MiniBlogAPI
 
 ### 2️⃣ Configure the database connection
 
-Edit your `appsettings.json` file:
+Create and edit your `appsettings.json` file:
 ```json
 "ConnectionStrings": {
   "DefaultConnection": "Your connection link"
